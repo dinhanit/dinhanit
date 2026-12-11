@@ -219,7 +219,11 @@ flowchart LR
   <img height="175" alt="Ngo Dinh An's contribution streak" src="https://github-readme-streak-stats.herokuapp.com?user=dinhanit&hide_border=true&ring=7B2FFF&fire=0891B2&currStreakLabel=7B2FFF" />
 </picture>
 
-[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=dinhanit&bg_color=00000000&color=A855F7&line=22D3EE&point=F472B6&area=true&hide_border=true&custom_title=Contribution%20Graph)](https://github.com/dinhanit)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dinhanit&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dinhanit&theme=github" />
+  <img width="100%" alt="Ngo Dinh An's contribution graph" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dinhanit&theme=github" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dinhanit/dinhanit/output/github-contribution-grid-snake-dark.svg" />
