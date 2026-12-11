@@ -7,15 +7,17 @@
 [![Profile views](https://komarev.com/ghpvc/?username=dinhanit&label=PROFILE+VIEWS&color=7B2FFF&style=for-the-badge)](https://github.com/dinhanit)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dinhanit/)
 [![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ngodinhan2k3@gmail.com)
+![Experience](https://img.shields.io/badge/💼_Experience-2.5%2B_years-22D3EE?style=for-the-badge)
 
 </div>
 
 ## 👨‍💻 About me
 
-I'm an **AI Engineer & Technical Lead at FPT Software**. I design and ship **agentic AI platforms** — taking ideas from a whiteboard sketch to multi-service systems running in production, with the evaluation, observability and documentation that keep them maintainable.
+I'm an **AI Engineer & Technical Lead at FPT Software** with **2.5+ years of hands-on experience** in AI engineering (since April 2024). I design and ship **agentic AI platforms** — taking ideas from a whiteboard sketch to multi-service systems running in production, with the evaluation, observability and documentation that keep them maintainable.
 
 ```yaml
 role:        AI Engineer · Technical Lead @ FPT Software
+experience:  2.5+ years (since April 2024)
 focus:       [Multi-agent systems, Document AI, RAG, Text-to-SQL, Computer Vision]
 protocols:   [A2A, MCP, OpenAI-compatible gateways]
 clouds:      [AWS, Azure, Google Cloud (Vertex AI)]
